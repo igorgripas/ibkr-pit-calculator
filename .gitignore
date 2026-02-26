@@ -1,0 +1,5 @@
+*.csv
+nbp_cache.json
+__pycache__/
+*.pyc
+202*/
